@@ -1,9 +1,12 @@
 {
-  "aktualizacja": "03.12.2026 13:30",
+  "aktualizacja": "03.12.2026 13:45",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
-    "wejscia_naruszone": []
+    "wejscia_naruszone": [
+      "Wejście 1",
+      "Wejście 7"
+    ]
   },
   "rekuperator": {
     "bypass": "Zamknięty (auto)",
@@ -17,7 +20,7 @@
   },
   "temperatury": {
     "cpu_ha": "61.3",
-    "czerpnia": "1.7",
+    "czerpnia": "1.8",
     "garaz": "unavailable",
     "kotlownia": "unavailable",
     "lazienka": "21.7",
@@ -37,7 +40,7 @@
     "sypialnia_klima": "24",
     "wiatrolap": "unavailable",
     "wyciag": "21.7",
-    "wyrzutnia": "5.7",
+    "wyrzutnia": "5.9",
     "zewnetrzna_polnoc": "unavailable",
     "zewnetrzna_wschod": "unavailable"
   },
