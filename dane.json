@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "05.12.2026 23:00",
+  "aktualizacja": "05.12.2026 23:15",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -7,27 +7,27 @@
   },
   "rekuperator": {
     "bypass": "Zamknięty (auto)",
-    "co2": "580.0",
+    "co2": "600.0",
     "error_code": "0.0",
     "filtry_dni": "12.0",
-    "nawiew": "90.0",
+    "nawiew": "340.0",
     "status": "on",
     "tryb": "Tryb inteligentny",
-    "wyciag": "90.0"
+    "wyciag": "300.0"
   },
   "temperatury": {
-    "cpu_ha": "62.3",
-    "czerpnia": "1.5",
+    "cpu_ha": "60.9",
+    "czerpnia": "0.6",
     "garaz": "unavailable",
     "kotlownia": "unavailable",
-    "lazienka": "23.5",
+    "lazienka": "23.6",
     "nagrzewnica": "0.3",
-    "nawiew": "20.8",
+    "nawiew": "17.1",
     "parownica": "26",
-    "piwnica": "19.3",
+    "piwnica": "19.4",
     "pokoj_franka": "23.17",
     "pokoj_z_jaskolka": "22.63",
-    "rekuperator": "20.8",
+    "rekuperator": "17.1",
     "salon": "23.08",
     "salon_klima": "24",
     "stacja_1": "unavailable",
@@ -36,15 +36,15 @@
     "sypialnia": "22.95",
     "sypialnia_klima": "25",
     "wiatrolap": "unavailable",
-    "wyciag": "23.3",
-    "wyrzutnia": "7.2",
+    "wyciag": "23.8",
+    "wyrzutnia": "8.7",
     "zewnetrzna_polnoc": "unavailable",
     "zewnetrzna_wschod": "unavailable"
   },
   "wilgotnosc": {
-    "lazienka": "48",
-    "piwnica": "55",
-    "powietrze": "43.0",
+    "lazienka": "77",
+    "piwnica": "56",
+    "powietrze": "51.0",
     "stacja": "unavailable"
   },
   "zmiekczacz": {
