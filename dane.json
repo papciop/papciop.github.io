@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "05.12.2026 19:15",
+  "aktualizacja": "05.12.2026 19:30",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -45,7 +45,7 @@
   },
   "wilgotnosc": {
     "lazienka": "52",
-    "piwnica": "54",
+    "piwnica": "55",
     "powietrze": "43.0",
     "stacja": "unavailable"
   },
