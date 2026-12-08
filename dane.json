@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "08.12.2026 08:15",
+  "aktualizacja": "08.12.2026 08:30",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -16,7 +16,7 @@
     "wyciag": "90.0"
   },
   "temperatury": {
-    "cpu_ha": "62.3",
+    "cpu_ha": "61.8",
     "czerpnia": "1.2",
     "garaz": "unavailable",
     "kotlownia": "unavailable",
@@ -42,7 +42,7 @@
     "zewnetrzna_wschod": "unavailable"
   },
   "wilgotnosc": {
-    "lazienka": "43",
+    "lazienka": "40",
     "piwnica": "53",
     "powietrze": "33.0",
     "stacja": "unavailable"
