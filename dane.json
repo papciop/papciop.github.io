@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "09.12.2026 15:45",
+  "aktualizacja": "09.12.2026 16:00",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -16,7 +16,7 @@
     "wyciag": "90.0"
   },
   "temperatury": {
-    "cpu_ha": "61.3",
+    "cpu_ha": "61.8",
     "czerpnia": "2.0",
     "garaz": "unavailable",
     "kotlownia": "unavailable",
