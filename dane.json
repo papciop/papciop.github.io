@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "10.12.2026 22:00",
+  "aktualizacja": "10.12.2026 22:15",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -7,7 +7,7 @@
   },
   "rekuperator": {
     "bypass": "Zamknięty (auto)",
-    "co2": "530.0",
+    "co2": "550.0",
     "error_code": "0.0",
     "filtry_dni": "8.0",
     "nawiew": "90.0",
@@ -28,7 +28,7 @@
     "pokoj_franka": "23.38",
     "pokoj_z_jaskolka": "22.67",
     "rekuperator": "22.4",
-    "salon": "23.21",
+    "salon": "23.19",
     "salon_klima": "25",
     "stacja_1": "unavailable",
     "stacja_2": "unavailable",
@@ -42,9 +42,9 @@
     "zewnetrzna_wschod": "unavailable"
   },
   "wilgotnosc": {
-    "lazienka": "56",
+    "lazienka": "57",
     "piwnica": "54",
-    "powietrze": "43.0",
+    "powietrze": "47.0",
     "stacja": "unavailable"
   },
   "zmiekczacz": {
