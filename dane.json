@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "11.12.2026 11:00",
+  "aktualizacja": "11.12.2026 11:15",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -16,8 +16,8 @@
     "wyciag": "90.0"
   },
   "temperatury": {
-    "cpu_ha": "51.1",
-    "czerpnia": "3.3",
+    "cpu_ha": "50.6",
+    "czerpnia": "3.2",
     "garaz": "unavailable",
     "kotlownia": "unavailable",
     "lazienka": "23.0",
@@ -28,7 +28,7 @@
     "pokoj_franka": "23.14",
     "pokoj_z_jaskolka": "22.8",
     "rekuperator": "22.1",
-    "salon": "23.1",
+    "salon": "23.08",
     "salon_klima": "25",
     "stacja_1": "unavailable",
     "stacja_2": "unavailable",
