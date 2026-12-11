@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "11.12.2026 22:00",
+  "aktualizacja": "11.12.2026 22:15",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -25,10 +25,10 @@
     "nawiew": "unavailable",
     "parownica": "27",
     "piwnica": "18.9",
-    "pokoj_franka": "23.42",
+    "pokoj_franka": "23.34",
     "pokoj_z_jaskolka": "22.54",
     "rekuperator": "unavailable",
-    "salon": "22.99",
+    "salon": "23.04",
     "salon_klima": "25",
     "stacja_1": "unavailable",
     "stacja_2": "unavailable",
@@ -42,7 +42,7 @@
     "zewnetrzna_wschod": "unavailable"
   },
   "wilgotnosc": {
-    "lazienka": "40",
+    "lazienka": "48",
     "piwnica": "53",
     "powietrze": "unavailable",
     "stacja": "unavailable"
