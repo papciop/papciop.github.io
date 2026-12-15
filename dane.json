@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "15.12.2026 08:00",
+  "aktualizacja": "15.12.2026 08:15",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -17,7 +17,7 @@
   },
   "temperatury": {
     "cpu_ha": "50.1",
-    "czerpnia": "-2.1",
+    "czerpnia": "-2.0",
     "garaz": "unavailable",
     "kotlownia": "unavailable",
     "lazienka": "23.3",
@@ -25,7 +25,7 @@
     "nawiew": "20.1",
     "parownica": "26",
     "piwnica": "18.8",
-    "pokoj_franka": "22.86",
+    "pokoj_franka": "22.84",
     "pokoj_z_jaskolka": "22.26",
     "rekuperator": "20.1",
     "salon": "22.78",
