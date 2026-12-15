@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "15.12.2026 05:15",
+  "aktualizacja": "15.12.2026 05:30",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -16,8 +16,8 @@
     "wyciag": "90.0"
   },
   "temperatury": {
-    "cpu_ha": "51.1",
-    "czerpnia": "-3.0",
+    "cpu_ha": "50.1",
+    "czerpnia": "-3.2",
     "garaz": "unavailable",
     "kotlownia": "unavailable",
     "lazienka": "23.4",
@@ -33,16 +33,16 @@
     "stacja_1": "unavailable",
     "stacja_2": "unavailable",
     "strych": "unavailable",
-    "sypialnia": "22.89",
+    "sypialnia": "22.86",
     "sypialnia_klima": "25",
     "wiatrolap": "unavailable",
     "wyciag": "23.1",
-    "wyrzutnia": "3.9",
+    "wyrzutnia": "4.0",
     "zewnetrzna_polnoc": "unavailable",
     "zewnetrzna_wschod": "unavailable"
   },
   "wilgotnosc": {
-    "lazienka": "39",
+    "lazienka": "37",
     "piwnica": "53",
     "powietrze": "34.0",
     "stacja": "unavailable"
