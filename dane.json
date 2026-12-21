@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "21.12.2026 12:15",
+  "aktualizacja": "21.12.2026 12:30",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -23,8 +23,8 @@
     "lazienka": "24.6",
     "nagrzewnica": "0.3",
     "nawiew": "23.0",
-    "parownica": "25",
-    "piwnica": "19.0",
+    "parownica": "26",
+    "piwnica": "18.9",
     "pokoj_franka": "unknown",
     "pokoj_z_jaskolka": "unknown",
     "rekuperator": "23.0",
@@ -42,7 +42,7 @@
     "zewnetrzna_wschod": "unavailable"
   },
   "wilgotnosc": {
-    "lazienka": "45",
+    "lazienka": "44",
     "piwnica": "58",
     "powietrze": "40.0",
     "stacja": "unavailable"
