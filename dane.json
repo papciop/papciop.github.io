@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "23.12.2026 04:00",
+  "aktualizacja": "23.12.2026 04:15",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -16,7 +16,7 @@
     "wyciag": "unavailable"
   },
   "temperatury": {
-    "cpu_ha": "57.0",
+    "cpu_ha": "57.9",
     "czerpnia": "unavailable",
     "garaz": "unavailable",
     "kotlownia": "unavailable",
