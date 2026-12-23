@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "23.12.2026 01:45",
+  "aktualizacja": "23.12.2026 02:00",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -20,10 +20,10 @@
     "czerpnia": "unavailable",
     "garaz": "unavailable",
     "kotlownia": "unavailable",
-    "lazienka": "24.3",
+    "lazienka": "24.2",
     "nagrzewnica": "unavailable",
     "nawiew": "unavailable",
-    "parownica": "26",
+    "parownica": "27",
     "piwnica": "19.0",
     "pokoj_franka": "unknown",
     "pokoj_z_jaskolka": "unknown",
@@ -42,7 +42,7 @@
     "zewnetrzna_wschod": "unavailable"
   },
   "wilgotnosc": {
-    "lazienka": "53",
+    "lazienka": "50",
     "piwnica": "59",
     "powietrze": "unavailable",
     "stacja": "unavailable"
