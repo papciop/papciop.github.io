@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "25.12.2026 03:30",
+  "aktualizacja": "25.12.2026 03:45",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -20,7 +20,7 @@
     "czerpnia": "7.1",
     "garaz": "unavailable",
     "kotlownia": "unavailable",
-    "lazienka": "25.2",
+    "lazienka": "25.3",
     "nagrzewnica": "0.3",
     "nawiew": "22.1",
     "parownica": "27",
@@ -43,7 +43,7 @@
   },
   "wilgotnosc": {
     "lazienka": "48",
-    "piwnica": "59",
+    "piwnica": "60",
     "powietrze": "42.0",
     "stacja": "unavailable"
   },
