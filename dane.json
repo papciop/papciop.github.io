@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "27.12.2026 06:00",
+  "aktualizacja": "27.12.2026 06:15",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -16,11 +16,11 @@
     "wyciag": "90.0"
   },
   "temperatury": {
-    "cpu_ha": "55.0",
-    "czerpnia": "1.4",
+    "cpu_ha": "56.5",
+    "czerpnia": "1.2",
     "garaz": "unavailable",
     "kotlownia": "unavailable",
-    "lazienka": "23.7",
+    "lazienka": "23.6",
     "nagrzewnica": "0.3",
     "nawiew": "21.1",
     "parownica": "26",
