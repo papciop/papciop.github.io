@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "30.12.2026 02:45",
+  "aktualizacja": "30.12.2026 03:00",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -17,14 +17,14 @@
   },
   "temperatury": {
     "cpu_ha": "55.5",
-    "czerpnia": "7.5",
+    "czerpnia": "7.6",
     "garaz": "unavailable",
     "kotlownia": "unavailable",
-    "lazienka": "24.5",
+    "lazienka": "24.6",
     "nagrzewnica": "0.3",
     "nawiew": "22.6",
     "parownica": "25",
-    "piwnica": "18.9",
+    "piwnica": "18.8",
     "pokoj_franka": "unknown",
     "pokoj_z_jaskolka": "unknown",
     "rekuperator": "22.6",
@@ -42,8 +42,8 @@
     "zewnetrzna_wschod": "unavailable"
   },
   "wilgotnosc": {
-    "lazienka": "49",
-    "piwnica": "60",
+    "lazienka": "48",
+    "piwnica": "59",
     "powietrze": "40.0",
     "stacja": "unavailable"
   },
