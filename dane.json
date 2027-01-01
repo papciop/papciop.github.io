@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "01.01.2027 02:00",
+  "aktualizacja": "01.01.2027 02:15",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -7,7 +7,7 @@
   },
   "rekuperator": {
     "bypass": "Zamknięty (auto)",
-    "co2": "540.0",
+    "co2": "520.0",
     "error_code": "0.0",
     "filtry_dni": "0.0",
     "nawiew": "90.0",
@@ -16,18 +16,18 @@
     "wyciag": "90.0"
   },
   "temperatury": {
-    "cpu_ha": "55.5",
-    "czerpnia": "6.7",
+    "cpu_ha": "56.5",
+    "czerpnia": "6.6",
     "garaz": "unavailable",
     "kotlownia": "unavailable",
     "lazienka": "24.3",
     "nagrzewnica": "0.3",
-    "nawiew": "22.4",
+    "nawiew": "22.5",
     "parownica": "25",
     "piwnica": "18.9",
     "pokoj_franka": "unknown",
     "pokoj_z_jaskolka": "unknown",
-    "rekuperator": "22.4",
+    "rekuperator": "22.5",
     "salon": "unknown",
     "salon_klima": "25",
     "stacja_1": "unavailable",
@@ -36,7 +36,7 @@
     "sypialnia": "unknown",
     "sypialnia_klima": "25",
     "wiatrolap": "unavailable",
-    "wyciag": "24.1",
+    "wyciag": "24.0",
     "wyrzutnia": "11.4",
     "zewnetrzna_polnoc": "unavailable",
     "zewnetrzna_wschod": "unavailable"
@@ -48,7 +48,7 @@
     "stacja": "unavailable"
   },
   "zmiekczacz": {
-    "dni_do_konca": "32",
+    "dni_do_konca": "31",
     "sol_procent": "60.0"
   }
 }
