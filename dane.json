@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "02.01.2027 03:45",
+  "aktualizacja": "02.01.2027 04:00",
   "alarm": {
     "strefa_1": "disarmed",
     "strefa_2": "disarmed",
@@ -16,15 +16,15 @@
     "wyciag": "90.0"
   },
   "temperatury": {
-    "cpu_ha": "55.5",
-    "czerpnia": "6.7",
+    "cpu_ha": "56.5",
+    "czerpnia": "6.8",
     "garaz": "unavailable",
     "kotlownia": "unavailable",
     "lazienka": "23.7",
     "nagrzewnica": "0.3",
     "nawiew": "22.2",
     "parownica": "26",
-    "piwnica": "18.8",
+    "piwnica": "18.9",
     "pokoj_franka": "unknown",
     "pokoj_z_jaskolka": "unknown",
     "rekuperator": "22.2",
@@ -36,8 +36,8 @@
     "sypialnia": "unknown",
     "sypialnia_klima": "25",
     "wiatrolap": "unavailable",
-    "wyciag": "23.8",
-    "wyrzutnia": "11.1",
+    "wyciag": "23.9",
+    "wyrzutnia": "11.2",
     "zewnetrzna_polnoc": "unavailable",
     "zewnetrzna_wschod": "unavailable"
   },
